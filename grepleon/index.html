@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="UTF-8">
-    <title> Grepleon </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Grepleon — личный сайт программиста</title>
+    <link rel="canonical" href="https://grepleon.com/">
     <link rel="stylesheet" href="styles/main_style.css">
     <link rel="stylesheet" href="styles/sides.css">
     <link rel="stylesheet" href="styles/base.css">
@@ -14,10 +15,11 @@
     <link rel="stylesheet" href="styles/langs.css">
     <link rel="stylesheet" href="styles/grep.css">
 
-    <meta name="description" content="Grepleon — программист. Мои проекты, ссылки и контакты.">
+    <meta name="description" content="Grepleon — личный сайт программиста: проекты на Python, C++ и C#, игра NewGovernment, физический симулятор, ссылки и контакты.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://grepleon.com/">
-    <meta property="og:title" content="Grepleon">
+    <meta property="og:title" content="Grepleon — личный сайт программиста">
     <meta property="og:description" content="Мои проекты, игры и ссылки. Python, C++, C#, веб.">
     <meta property="og:image" content="https://grepleon.com/res/og-image.png">
     <meta property="og:locale" content="ru_RU">
@@ -26,12 +28,35 @@
     <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="Grepleon">
 
-    <script src="scripts/langs.js" defer> </script>
-    <script src="scripts/hover.js" defer> </script>
-    <script src="scripts/change_lang.js" defer> </script>
-    <script src="scripts/glow.js" defer> </script>
-    <script src="scripts/copy.js" defer> </script>
-    <script src="scripts/grep.js" defer> </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Grepleon",
+        "alternateName": "Grepleon — личный сайт программиста",
+        "url": "https://grepleon.com/",
+        "inLanguage": ["ru", "en"],
+        "author": {
+            "@type": "Person",
+            "name": "Grepleon",
+            "jobTitle": "Программист",
+            "url": "https://grepleon.com/",
+            "sameAs": [
+                "https://github.com/Grepleon",
+                "https://codeberg.org/Grepleon",
+                "https://www.youtube.com/@Grepleon",
+                "https://t.me/GrepleonTg"
+            ]
+        }
+    }
+    </script>
+
+    <script src="scripts/langs.js" defer></script>
+    <script src="scripts/hover.js" defer></script>
+    <script src="scripts/change_lang.js" defer></script>
+    <script src="scripts/glow.js" defer></script>
+    <script src="scripts/copy.js" defer></script>
+    <script src="scripts/grep.js" defer></script>
 
     <link rel="icon" type="image/png" href="res/Grepleon%202026.08%20logo-circle.png">
 </head>
@@ -56,7 +81,7 @@
             <h3 id="job">Программист</h3>
             <p class="dim" id="des">&gt; Возможно, я умею работать с кодом</p>
 
-            <button id="button-ru" type="button" class="button-lang"><span class="marker">&gt;</span>&gt Русский</button>
+            <button id="button-ru" type="button" class="button-lang"><span class="marker">&gt;</span>&gt; Русский</button>
             <button id="button-en" type="button" class="button-lang"><span class="marker">&gt;</span>  English</button>
         </div>
         <div class="right-side">
@@ -91,7 +116,7 @@
                 Помимо этого я разрабатываю игру на Python —
                 <a href="https://github.com/Grepleon/NewGovernment">NewGovernment</a>.
                 Постепенно хочу собрать на этом сайте все или почти все
-                свои проекты и рассказать, то как они устроены
+                свои проекты и рассказать, как они устроены.
             </p>
             <section id="contacts">
                 <h3 class="main-color" id="headline-3">&gt; Связаться со мной</h3>
@@ -103,7 +128,7 @@
                     </div>
                 </div>
             </section>
-            <section id="projects">
+            <section id="projects" data-nosnippet>
                 <h3 class="main-color" id="headline-4">&gt; Проекты (те, что дожили до публикации)</h3>
                 <div id="base-4" class="base">
                     <p class="projects-intro">&gt;&gt; Мною сделано очень много проектов, и каждый проект начинался с вопроса: "А можно ли так сделать?". И каждый раз ответ был "Да!"</p>
@@ -233,7 +258,7 @@
                                     <span class="language-icon">HT</span>
                                     <span class="language-tag">Web</span>
                                 </div>
-                                <h4>HTML & CSS</h4>
+                                <h4>HTML &amp; CSS</h4>
                                 <p>
                                     Основа моих веб-проектов.
                                     Использую HTML для структуры страниц,
